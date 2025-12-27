@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "merleffect",
+	"version": "${version}",
+	"name": "Merl Effect",
+	"description": "Adds a custom potion effect and potions that give you the Merl Effect. What is the Merl Effect? You can find that out for yourself!",
+	"authors": [
+		"downloadableduck & The Merl Team"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/merleffect/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"org.merl.MerlEffect"
+		],
+		"client": [
+			"org.merl.MerlEffectClient"
+		]
+	},
+	"mixins": [
+		"merleffect.mixins.json",
+		{
+			"config": "merleffect.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.3",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

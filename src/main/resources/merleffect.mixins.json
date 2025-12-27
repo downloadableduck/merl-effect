@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "org.merl.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+      "EffectMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
