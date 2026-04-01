@@ -20,6 +20,5 @@ public class Effect extends MobEffect {
     public boolean applyEffectTick(@NotNull ServerLevel world, @NotNull LivingEntity entity, int amplifier) {
         return true;
     }
-
 }
 

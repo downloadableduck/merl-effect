@@ -12,7 +12,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 @Mixin(Language.class)
 public class EffectMixinClient {
 
-    @Inject(method = "getOrDefault(Ljava/lang/String;)Ljava/lang/String;", at = @At("HEAD"), cancellable = true)
+    @Inject(method = "Lnet/minecraft/locale/Language;getOrDefault(Ljava/lang/String;)Ljava/lang/String;", at = @At("HEAD"), cancellable = true)
     public void onGetOrDefault(String key, CallbackInfoReturnable<String> cir) {
         LocalPlayer player = Minecraft.getInstance().player;
 

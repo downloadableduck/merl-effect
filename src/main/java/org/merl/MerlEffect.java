@@ -1,7 +1,7 @@
 package org.merl;
 
 import net.fabricmc.api.ModInitializer;
-import net.fabricmc.fabric.api.registry.FabricBrewingRecipeRegistryBuilder;
+import net.fabricmc.fabric.api.registry.FabricPotionBrewingBuilder;
 import net.minecraft.core.Holder;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -30,7 +30,7 @@ public class MerlEffect implements ModInitializer {
 
     @Override
     public void onInitialize() {
-        FabricBrewingRecipeRegistryBuilder.BUILD.register(builder -> builder.addMix(
+        FabricPotionBrewingBuilder.BUILD.register(builder -> builder.addMix(
                 Potions.WATER,
                 Items.NETHER_STAR,
                 BuiltInRegistries.POTION.wrapAsHolder(MERL_POTION)
