@@ -16,8 +16,8 @@ public class Watcher {
 
                 client.getLanguageManager().onResourceManagerReload(client.getResourceManager());
 
-                if (client.screen != null) {
-                    client.screen.init(client.getWindow().getGuiScaledWidth(), client.getWindow().getGuiScaledHeight());
+                if (client.gui.screen() != null) {
+                    client.gui.screen().init(client.getWindow().getGuiScaledWidth(), client.getWindow().getGuiScaledHeight());
                 }
             }
         });
